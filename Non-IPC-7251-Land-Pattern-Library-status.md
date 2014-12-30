@@ -1,1 +1,1 @@
-TODO
+The following table shows the current status of the Non-IPC-7251 Land Pattern Libraries:
