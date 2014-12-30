@@ -70,7 +70,7 @@ The following table shows the current status of the IEEE Std 315-1975 / IEC 6061
 | `G-oscillator`				| -                 |
 | `G-electronicChopper`				| -                 |
 | `G-ignitionMagneto`				| -                 |
-| `G-interrupterVibrator			| -                 |
+| `G-interrupterVibrator`			| -                 |
 | `G-rotatingAmplifier`				| -                 |
 | `G-telephoneMagneto`				| -                 |
 | `H-hardware`					| -                 |
