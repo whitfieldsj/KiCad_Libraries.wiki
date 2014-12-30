@@ -1,1 +1,1 @@
-TODO
+The following table shows the current status of the IPC-7351 Land Pattern Libraries:
