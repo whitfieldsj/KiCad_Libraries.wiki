@@ -1,155 +1,155 @@
 The following table shows the current status of the IEEE Std 315-1975 / IEC 60617 Symbol Libraries:
 
-| Library (.dcm, .lib)     			| Status            |
-|-----------------------------------------------|-------------------|
-| `A-separableAssembly`				| -                 |
-| `AR-amplifier`				| -                 |
-| `AR-repeater`					| -                 |
-| `AT-attenuator`				| -                 |
-| `AT-isolator`					| Started           |
-| `AT-bolometer`				| -                 |
-| `AT-capacitiveTermination`		        | -                 |
-| `AT-inductiveTermination`			| -                 |
-| `AT-resistiveTermination`			| -                 |
-| `AT-pad`					| -                 |
-| `B-blower`				        | -                 |
-| `B-generator`					| -                 |
-| `B-motor`					| -                 |
-| `B-synchro`					| -                 |
-| `BT-battery`					| Started           |
-| `BT-photovoltaic`				| Started           |
-| `C-capacitorNonPolarized`			| Finished          |
-| `C-capacitorPolarized`			| Finished          |
-| `C-capacitorMisc`				| Started           |
-| `C-capacitorNetwork`				| -                 |
-| `CB-circuitBreaker`				| Started           |
-| `CB-networkProtector`				| -                 |
-| `CP-connectorAdapter`			        | -                 |
-| `CP-coupling`					| -                 |
-| `CP-junction`					| -                 |
-| `D-diode`					| Started           |
-| `DC-directionalCoupler`			| -                 |
-| `DL-delayFunction`				| -                 |
-| `DS-alphanumericDisplay`			| Started           |
-| `DS-lightEmittingDiode`			| Started           |
-| `DS-generalLightSource`			| -                 |
-| `DS-visualSignallingDevice`			| -                 |
-| `E-aluminiumCell`				| -                 |
-| `E-antenna`					| -                 |
-| `E-armature`					| -                 |
-| `E-bindingPost`				| -                 |
-| `E-cableTermination`				| -                 |
-| `E-carbonBlock`				| -                 |
-| `E-circuitTerminal`				| -                 |
-| `E-conductivityCell`				| -                 |
-| `E-electricalContact`				| -                 |
-| `E-electricalShield`				| -                 |
-| `E-electrolyticCell`				| -                 |
-| `E-ferriteBeadRings`				| -                 |
-| `E-filmElement`			        | -                 |
-| `E-gap`					| -                 |
-| `E-hallElement`				| -                 |
-| `E-igniterGap`				| -                 |
-| `E-insulator`					| -                 |
-| `E-lightningArrester`				| -                 |
-| `E-magneticCore`				| -                 |
-| `E-miscellaneousElectricalPart`		| -                 |
-| `E-opticalShield`				| -                 |
-| `E-permanentMagnet`				| -                 |
-| `E-rotaryJoint`				| -                 |
-| `E-shortCircuit`				| -                 |
-| `E-sparkGap`					| -                 |
-| `E-splice`					| -                 |
-| `E-telephoneProtector`			| -                 |
-| `E-terminal`					| -                 |
-| `E-valveElement`				| -                 |
-| `E-vibratingReed`				| -                 |
-| `EQ-equalizer`				| -                 |
-| `F-fuse`					| Started           |
-| `FL-filter`					| Started           |
-| `G-oscillator`				| -                 |
-| `G-electronicChopper`				| -                 |
-| `G-ignitionMagneto`				| -                 |
-| `G-interrupterVibrator`			| -                 |
-| `G-rotatingAmplifier`				| -                 |
-| `G-telephoneMagneto`				| -                 |
-| `H-hardware`					| -                 |
-| `HP-hydraulicPart`				| -                 |
-| `HR-heater`					| -                 |
-| `HR-heatingLamp`				| -                 |
-| `HR-heatingResistor`				| -                 |
-| `HR-infraredLamp`				| -                 |
-| `HR-thermomechanicalTransducer`	        | -                 |
-| `HS-handset`					| -                 |
-| `HT-earphone`				        | -                 |
-| `HT-electricalheadset`		        | -                 |
-| `HT-receiver`					| -                 |
-| `HT-telephoneReceiver`			| -                 |
-| `HY-circulator`			        | -                 |
-| `HY-directionallySelectiveTransmissionDevice`	| -                 |
-| `J-stationaryReceptacleGeneric`		| Started           |
-| `J-stationaryReceptacle`                      | Started           |
-| `J-waveguideFlange`                           | -                 |
-| `K-contactor`                                 | -                 |
-| `K-relay`                                     | Started           |
-| `L-coil`                                      | -                 |
-| `L-inductor`                                  | Started           |
-| `L-electricalSolenoid`                        | -                 |
-| `L-fieldWinding`                              | -                 |
-| `L-generatorField`                            | -                 |
-| `L-motorField`                                | -                 |
-| `L-reactor`                                   | -                 |
-| `L-winding`                                   | -                 |
-| `LS-audibleSignallingDevice`                  | -                 |
-| `M-readoutDevice`                             | Started           |
-| `MG-machine`                                  | -                 |
-| `MK-microphone`                               | -                 |
-| `MP-mechanicalPart`                           | -                 |
-| `MT-transducer`                               | -                 |
-| `P-movableReceptacle`                         | -                 |
-| `PS-powerSupply`                              | -                 |
-| `PS-rectifier`                                | Started           |
-| `PU-pickup`                                   | -                 |
-| `Q-transistor`                                | Started           |
-| `Q-Thyristor`                                 | Started           |
-| `R-resistor`                                  | Finished          |
-| `R-resistorNetwork`                           | Started           |
-| `R-resistorVaraible`                          | Started           |
-| `RE-radioReceiver`                            | -                 |
-| `RT-thermistor`				| Started           |
-| `RV-varistor`					| Started           |
-| `S-switch`                                    | Started           |
-| `T-transformer`                               | Started           |
-| `TB-terminalBoard`                            | -                 |
-| `TC-thermocouple`                             | -                 |
-| `TC-thermopile`                               | -                 |
-| `TP-testPoint`                                | Started           |
-| `U-standardLogic`                             | Started           |
-| `U-standardLogicGate`                         | Started           |
-| `U-littleLogic`                               | Started           |
-| `U-littleLogicGate`                           | Started           |
-| `U-microcontroller`                           | Started           |
-| `U-digitalPowerControl`                       | -                 |
-| `U-exposedPad`                                | Started           |
-| `U-digitalPotentiometer`                      | -                 |
-| `U-interface`                        	        | -                 |
-| `U-dataConverter`                             | -                 |
-| `U-digitalPowerSupervision`                   | -                 |
-| `U-digitalSignalProcessor`                    | -                 |
-| `U-integratedSwitch`                          | -                 |
-| `U-microprocessor`                            | -                 |
-| `U-sensorsSensorControl`                      | -                 |
-| `U-microcircuit`                              | -                 |
-| `U-micromodule`                  	        | -                 |
-| `U-integratedAmplifier`                       | Started           |
-| `U-realTimeClock`                             | -                 |
-| `U-timer`                 		        | Started           |
-| `V-electronTube`                              | -                 |
-| `VR-voltageRegulator`                         | Started           |
-| `W-transmissionPath`                          | -                 |
-| `X-fuseHolder`                                | -                 |
-| `X-lampHolder`                                | -                 |
-| `X-socket`                                    | -                 |
-| `Y-crystal`                                   | Started           |
-| `Z-miscellaneous`                             | -                 |
-| `power`        			        | Started           |
+| Library (.dcm, .lib)     			| Status            | No. Symbols |
+|-----------------------------------------------|-------------------|-------------|
+| `A-separableAssembly`				| -                 | -           |
+| `AR-amplifier`				| -                 | -           |
+| `AR-repeater`					| -                 | -           |
+| `AT-attenuator`				| -                 | -           |
+| `AT-isolator`					| Started           | 3           |
+| `AT-bolometer`				| -                 | -           |
+| `AT-capacitiveTermination`		        | -                 | -           |
+| `AT-inductiveTermination`			| -                 | -           |
+| `AT-resistiveTermination`			| -                 | -           |
+| `AT-pad`					| -                 | -           |
+| `B-blower`				        | -                 | -           |
+| `B-generator`					| -                 | -           |
+| `B-motor`					| -                 | -           |
+| `B-synchro`					| -                 | -           |
+| `BT-battery`					| Started           | 2           |
+| `BT-photovoltaic`				| Started           | 1           |
+| `C-capacitorNonPolarized`			| Finished          | 1           |
+| `C-capacitorPolarized`			| Finished          | 1           |
+| `C-capacitorMisc`				| Started           | 5           |
+| `C-capacitorNetwork`				| -                 | -           |
+| `CB-circuitBreaker`				| Started           | 1           |
+| `CB-networkProtector`				| -                 | -           |
+| `CP-connectorAdapter`			        | -                 | -           |
+| `CP-coupling`					| -                 | -           |
+| `CP-junction`					| -                 | -           |
+| `D-diode`					| Started           | 16          |
+| `DC-directionalCoupler`			| -                 | -           |
+| `DL-delayFunction`				| -                 | -           |
+| `DS-alphanumericDisplay`			| Started           | 116         |
+| `DS-lightEmittingDiode`			| Started           | 2           |
+| `DS-generalLightSource`			| -                 | -           |
+| `DS-visualSignallingDevice`			| -                 | -           |
+| `E-aluminiumCell`				| -                 | -           |
+| `E-antenna`					| -                 | -           |
+| `E-armature`					| -                 | -           |
+| `E-bindingPost`				| -                 | -           |
+| `E-cableTermination`				| -                 | -           |
+| `E-carbonBlock`				| -                 | -           |
+| `E-circuitTerminal`				| -                 | -           |
+| `E-conductivityCell`				| -                 | -           |
+| `E-electricalContact`				| -                 | -           |
+| `E-electricalShield`				| -                 | -           |
+| `E-electrolyticCell`				| -                 | -           |
+| `E-ferriteBeadRings`				| -                 | -           |
+| `E-filmElement`			        | -                 | -           |
+| `E-gap`					| -                 | -           |
+| `E-hallElement`				| -                 | -           |
+| `E-igniterGap`				| -                 | -           |
+| `E-insulator`					| -                 | -           |
+| `E-lightningArrester`				| -                 | -           |
+| `E-magneticCore`				| -                 | -           |
+| `E-miscellaneousElectricalPart`		| -                 | -           |
+| `E-opticalShield`				| -                 | -           |
+| `E-permanentMagnet`				| -                 | -           |
+| `E-rotaryJoint`				| -                 | -           |
+| `E-shortCircuit`				| -                 | -           |
+| `E-sparkGap`					| -                 | -           |
+| `E-splice`					| -                 | -           |
+| `E-telephoneProtector`			| -                 | -           |
+| `E-terminal`					| -                 | -           |
+| `E-valveElement`				| -                 | -           |
+| `E-vibratingReed`				| -                 | -           |
+| `EQ-equalizer`				| -                 | -           |
+| `F-fuse`					| Started           | 4           |
+| `FL-filter`					| Started           | 7           |
+| `G-oscillator`				| -                 | -           |
+| `G-electronicChopper`				| -                 | -           |
+| `G-ignitionMagneto`				| -                 | -           |
+| `G-interrupterVibrator`			| -                 | -           |
+| `G-rotatingAmplifier`				| -                 | -           |
+| `G-telephoneMagneto`				| -                 | -           |
+| `H-hardware`					| -                 | -           |
+| `HP-hydraulicPart`				| -                 | -           |
+| `HR-heater`					| -                 | -           |
+| `HR-heatingLamp`				| -                 | -           |
+| `HR-heatingResistor`				| -                 | -           |
+| `HR-infraredLamp`				| -                 | -           |
+| `HR-thermomechanicalTransducer`	        | -                 | -           |
+| `HS-handset`					| -                 | -           |
+| `HT-earphone`				        | -                 | -           |
+| `HT-electricalheadset`		        | -                 | -           |
+| `HT-receiver`					| -                 | -           |
+| `HT-telephoneReceiver`			| -                 | -           |
+| `HY-circulator`			        | -                 | -           |
+| `HY-directionallySelectiveTransmissionDevice`	| -                 | -           |
+| `J-stationaryReceptacleGeneric`		| Started           | 207         |
+| `J-stationaryReceptacle`                      | Started           | 20          |
+| `J-waveguideFlange`                           | -                 | -           |
+| `K-contactor`                                 | -                 | -           |
+| `K-relay`                                     | Started           | 8           |
+| `L-coil`                                      | -                 | -           |
+| `L-inductor`                                  | Started           | 5           |
+| `L-electricalSolenoid`                        | -                 | -           |
+| `L-fieldWinding`                              | -                 | -           |
+| `L-generatorField`                            | -                 | -           |
+| `L-motorField`                                | -                 | -           |
+| `L-reactor`                                   | -                 | -           |
+| `L-winding`                                   | -                 | -           |
+| `LS-audibleSignallingDevice`                  | -                 | -           |
+| `M-readoutDevice`                             | Started           | 43          |
+| `MG-machine`                                  | -                 | -           |
+| `MK-microphone`                               | -                 | -           |
+| `MP-mechanicalPart`                           | -                 | -           |
+| `MT-transducer`                               | -                 | -           |
+| `P-movableReceptacle`                         | -                 | -           |
+| `PS-powerSupply`                              | -                 | -           |
+| `PS-rectifier`                                | Started           | 4           |
+| `PU-pickup`                                   | -                 | -           |
+| `Q-transistor`                                | Started           | 27          |
+| `Q-Thyristor`                                 | Started           | 13          |
+| `R-resistor`                                  | Finished          | 1           |
+| `R-resistorNetwork`                           | Started           | 25          |
+| `R-resistorVaraible`                          | Started           | -           |
+| `RE-radioReceiver`                            | -                 | -           |
+| `RT-thermistor`				| Started           | 5           |
+| `RV-varistor`					| Started           | 1           |
+| `S-switch`                                    | Started           | 33          |
+| `T-transformer`                               | Started           | 6           |
+| `TB-terminalBoard`                            | -                 | -           |
+| `TC-thermocouple`                             | -                 | -           |
+| `TC-thermopile`                               | -                 | -           |
+| `TP-testPoint`                                | Started           | 1           |
+| `U-standardLogic`                             | Started           | 408         |
+| `U-standardLogicGate`                         | Started           | 96          |
+| `U-littleLogic`                               | Started           | 22          |
+| `U-littleLogicGate`                           | Started           | 73          |
+| `U-microcontroller`                           | Started           | 12          |
+| `U-digitalPowerControl`                       | -                 | -           |
+| `U-exposedPad`                                | Started           | 3           |
+| `U-digitalPotentiometer`                      | -                 | -           |
+| `U-interface`                        	        | -                 | -           |
+| `U-dataConverter`                             | -                 | -           |
+| `U-digitalPowerSupervision`                   | -                 | -           |
+| `U-digitalSignalProcessor`                    | -                 | -           |
+| `U-integratedSwitch`                          | -                 | -           |
+| `U-microprocessor`                            | -                 | -           |
+| `U-sensorsSensorControl`                      | -                 | -           |
+| `U-microcircuit`                              | -                 | -           |
+| `U-micromodule`                  	        | -                 | -           |
+| `U-integratedAmplifier`                       | Started           | 11          |
+| `U-realTimeClock`                             | -                 | -           |
+| `U-timer`                 		        | Started           | 2           |
+| `V-electronTube`                              | -                 | -           |
+| `VR-voltageRegulator`                         | Started           | 1           |
+| `W-transmissionPath`                          | -                 | -           |
+| `X-fuseHolder`                                | -                 | -           |
+| `X-lampHolder`                                | -                 | -           |
+| `X-socket`                                    | -                 | -           |
+| `Y-crystal`                                   | Started           | 3           |
+| `Z-miscellaneous`                             | -                 | -           |
+| `power`        			        | Started           | 23          |
