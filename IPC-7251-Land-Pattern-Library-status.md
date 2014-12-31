@@ -1,57 +1,57 @@
 The following table shows the current status of the IPC-7251 Land Pattern Libraries:
 
-| Library (.kicad_mod)                                      | Status     |
-|-----------------------------------------------------------|------------|
-| `CAPAD-capacitorsNonPolarizedAxialDiameter`               | -          |
-| `CAPADV-capacitorsNonPolarizedAxialDiameterVertical`      | -          |
-| `CAPAR-capacitorsNonPolarizedAxialRectangular`	    | -          |
-| `CAPARV-capacitorsNonPolarizedAxialRectangularVertical`   | -          |
-| `CAPRD-capacitorsNonPolarizedRadialDiameter`	            | -          |
-| `CAPRR-capacitorsNonPolarizedRadialRectangular`           | Started    |
-| `CAPRB-capacitorsNonPolarizedRadialDiscButton`	    | Started    |
-| `CAPPAD-capacitorsPolarizedAxialDiameter`	            | Started    |
-| `CAPPADV-capacitorsPolarizedAxialDiameterVertical`	    | -          |
-| `CAPPAR-capacitorsPolarizedAxialRectangular`		    | -          |
-| `CAPPARV-capacitorsPolarizedAxialRectangularVertical`	    | -          |
-| `CAPPRD-capacitorsPolarizedRadialDiameter`		    | Started    |
-| `CAPPRR-capacitorsPolarizedRadialRectangular`	            | -          |
-| `DIOAD-diodesAxialDiameter`			            | Started    |
-| `DIOADV-diodesAxialDiameterVertical`		            | -          |
-| `DIOAR-diodesAxialRectangular`	                    | -          |
-| `DIOARV-diodesAxialRectangularVertical`		    | -          |
-| `DIP-dualInlinePackages`			            | Finished   |
-| `DIPS-dualInlineSockets`			            | Finished   |
-| `FUSAD-fusesAxialDiameter`	                            | -          |
-| `FUSAR-fusesAxialRectangular`				    | -          |
-| `FUSADV-fusesAxialDiameterVertical`		            | -          |
-| `FUSARV-fusesAxialRectangularVertical`                    | -          |
-| `FUSRD-fusesRadialDiameter`		                    | -          |
-| `FUSRR-fusesRadialRectangular`	                    | -          |
-| `HDRV127P-headerVertical`		                    | -          |
-| `HDRV254P-headerVertical`			            | Finished   |
-| `HDRV200P-headerVertical`			            | Finished   |
-| `HDRRA127P-headerRightAngle`			            | -          |
-| `HDRRA200P-headerRightAngle`			            | -          |
-| `HDRRA254P-headerRightAngle`			            | Finished   |
-| `INDAD-inductorsAxialDiameter`		            | -          |
-| `INDADV-inductorsAxialDiameterVertical`	            | -          |
-| `INDAR-inductorsAxialRectangular`		            | -          |
-| `INDARV-inductorsAxialRectangularVertical`	            | -          |
-| `INDRD-inductorsRadialDiameter`		            | -          |
-| `INDRR-inductorsRadialRectangular`		            | -          |
-| `JUMP-jumpersWire`				            | -          |
-| `LEDRD-lightEmittingDiodesRadialDiameter`	            | Finished   |
-| `LEDRR-lightEmittingDiodesRadialRectangular`		    | -          |
-| `MTGNP-mountingHoleNonPlated`			            | Started    |
-| `MTGP-mountingHolePlated`	                            | Started    |
-| `PGA-pinGridArray`				            | -          |
-| `RESAD-resistorsAxialDiameter`		            | Started    |
-| `RESADV-resistorsAxialDiameterVertical`                   | -          |
-| `RESAR-ressistorsAxialRectangular`		            | -          |
-| `RESARV-ressistorsAxialRectangularVertical`               | -          |
-| `SIP-singleInLineNetworks`		                    | Started    |
-| `TPCW-testPointsRound`			            | -          |
-| `TPRW-testPointsSquare`			            | -          |
-| `OSC-oscillators`		                            | -          |
-| `TO-transistorOutlines`	                            | Started    |
-| `PAD-wire`			                            | -          |
+| Library (.kicad_mod)                                      | Status     | No. Land Patterns |
+|-----------------------------------------------------------|------------|-------------------|
+| `CAPAD-capacitorsNonPolarizedAxialDiameter`               | -          | -                 |
+| `CAPADV-capacitorsNonPolarizedAxialDiameterVertical`      | -          | -                 |
+| `CAPAR-capacitorsNonPolarizedAxialRectangular`	    | -          | -                 |
+| `CAPARV-capacitorsNonPolarizedAxialRectangularVertical`   | -          | -                 |
+| `CAPRD-capacitorsNonPolarizedRadialDiameter`	            | -          | -                 |
+| `CAPRR-capacitorsNonPolarizedRadialRectangular`           | Started    | 30                |
+| `CAPRB-capacitorsNonPolarizedRadialDiscButton`	    | Started    | 57                |
+| `CAPPAD-capacitorsPolarizedAxialDiameter`	            | Started    | 14                |
+| `CAPPADV-capacitorsPolarizedAxialDiameterVertical`	    | -          | -                 |
+| `CAPPAR-capacitorsPolarizedAxialRectangular`		    | -          | -                 |
+| `CAPPARV-capacitorsPolarizedAxialRectangularVertical`	    | -          | -                 |
+| `CAPPRD-capacitorsPolarizedRadialDiameter`		    | Started    | 23                |
+| `CAPPRR-capacitorsPolarizedRadialRectangular`	            | -          | -                 |
+| `DIOAD-diodesAxialDiameter`			            | Started    | 23                |
+| `DIOADV-diodesAxialDiameterVertical`		            | -          | -                 |
+| `DIOAR-diodesAxialRectangular`	                    | -          | -                 |
+| `DIOARV-diodesAxialRectangularVertical`		    | -          | -                 |
+| `DIP-dualInlinePackages`			            | Finished   | 20                |
+| `DIPS-dualInlineSockets`			            | Finished   | 20                |
+| `FUSAD-fusesAxialDiameter`	                            | -          | -                 |
+| `FUSAR-fusesAxialRectangular`				    | -          | -                 |
+| `FUSADV-fusesAxialDiameterVertical`		            | -          | -                 |
+| `FUSARV-fusesAxialRectangularVertical`                    | -          | -                 |
+| `FUSRD-fusesRadialDiameter`		                    | -          | -                 |
+| `FUSRR-fusesRadialRectangular`	                    | -          | -                 |
+| `HDRV127P-headerVertical`		                    | -          | -                 |
+| `HDRV254P-headerVertical`			            | Finished   | 78                |
+| `HDRV200P-headerVertical`			            | Finished   | 198               |
+| `HDRRA127P-headerRightAngle`			            | -          | -                 |
+| `HDRRA200P-headerRightAngle`			            | -          | -                 |
+| `HDRRA254P-headerRightAngle`			            | Finished   | 59                |
+| `INDAD-inductorsAxialDiameter`		            | -          | -                 |
+| `INDADV-inductorsAxialDiameterVertical`	            | -          | -                 |
+| `INDAR-inductorsAxialRectangular`		            | -          | -                 |
+| `INDARV-inductorsAxialRectangularVertical`	            | -          | -                 |
+| `INDRD-inductorsRadialDiameter`		            | -          | -                 |
+| `INDRR-inductorsRadialRectangular`		            | -          | -                 |
+| `JUMP-jumpersWire`				            | -          | -                 |
+| `LEDRD-lightEmittingDiodesRadialDiameter`	            | Finished   | 6                 |
+| `LEDRR-lightEmittingDiodesRadialRectangular`		    | -          | -                 |
+| `MTGNP-mountingHoleNonPlated`			            | Started    | 4                 |
+| `MTGP-mountingHolePlated`	                            | Started    | 12                |
+| `PGA-pinGridArray`				            | -          | -                 |
+| `RESAD-resistorsAxialDiameter`		            | Started    | 26                |
+| `RESADV-resistorsAxialDiameterVertical`                   | -          | -                 |
+| `RESAR-ressistorsAxialRectangular`		            | -          | -                 |
+| `RESARV-ressistorsAxialRectangularVertical`               | -          | -                 |
+| `SIP-singleInLineNetworks`		                    | Started    | 25                |
+| `TPCW-testPointsRound`			            | -          | -                 |
+| `TPRW-testPointsSquare`			            | -          | -                 |
+| `OSC-oscillators`		                            | -          | -                 |
+| `TO-transistorOutlines`	                            | Started    | 33                |
+| `PAD-wire`			                            | -          | -                 |
