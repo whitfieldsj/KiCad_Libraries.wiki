@@ -2,122 +2,122 @@ The following table shows the current status of the IPC-7351 Land Pattern Librar
 
 | Library (.kicad_mod)                                      | Status     | No. Land Patterns |
 |-----------------------------------------------------------|------------|-------------------|
-| `BGA30P-ballGridArrayNonSolderMaskDefined`                |            | -                 |
-| `BGA35P-ballGridArrayNonSolderMaskDefined`                |            | -                 |
-| `BGA40P-ballGridArrayNonSolderMaskDefined`                |            | 1                 |
-| `BGA50P-ballGridArrayNonSolderMaskDefined`                |            | 9                 |
-| `BGA65P-ballGridArrayNonSolderMaskDefined`                |            | 3                 |
-| `BGA75P-ballGridArrayNonSolderMaskDefined`                |            | -                 |
-| `BGA80P-ballGridArrayNonSolderMaskDefined`                |            | 17                |
-| `BGA100P-ballGridArrayNonSolderMaskDefined`               |            | 16                |
-| `BGA127P-ballGridArrayNonSolderMaskDefined`               |            | 38                |
-| `BGA150P-ballGridArrayNonSolderMaskDefined`               |            | 1                 |
-| `BGA30P-ballGridArraySolderMaskDefined`                   |            | -                 |
-| `BGA35P-ballGridArraySolderMaskDefined`                   |            | -                 |
-| `BGA40P-ballGridArraySolderMaskDefined`                   |            | 1                 |
-| `BGA50P-ballGridArraySolderMaskDefined`                   |            | 9                 |
-| `BGA65P-ballGridArraySolderMaskDefined`                   |            | 3                 |
-| `BGA75P-ballGridArraySolderMaskDefined`                   |            | -                 |
-| `BGA80P-ballGridArraySolderMaskDefined`                   |            | 17                |
-| `BGA100P-ballGridArraySolderMaskDefined`                  |            | 16                |
-| `BGA127P-ballGridArraySolderMaskDefined`                  |            | 38                |
-| `BGA150P-ballGridArraySolderMaskDefined`                  |            | 1                 |
-| `BGAS-ballGridArrayStaggeredNonSolderMaskDefined`         |            | 1                 |
-| `BGAS-ballGridArrayStaggeredSolderMaskDefined`            |            | 1                 |
-| `CAPCAV-capacitorsChipArrayConcave`                       |            | -                 |
-| `CAPCAF-capacitorsChipArrayFlat`                          |            | -                 |
-| `CAPCAXE-resistorsChipArrayConvexE`                       |            | -                 |
-| `CAPCAXS-resistorsChipArrayConvexS`                       |            | -                 |
-| `CAPC-capacitorsChipNonPolarized`                         |            | 18                |
-| `CAPCP-capacitorsChipPolarized`                           |            | 10                |
-| `CAPCWR-capacitorsChipWireRectangular`                    |            | 8                 |
-| `CAPM-capacitorsMouldedNonPolarized`                      |            | 8                 |
-| `CAPMP-capacitorsMouldedPolarized`                        |            | 8                 |
-| `CAPAE-capacitorsAluminiumElectrolytic`                   |            | 8                 |
-| `CFP127P-ceramicFlatPackage`                              |            | -                 |
-| `CGA-columnGridArray`                                     |            | -                 |
-| `XTAL-crystalOscillator`                                  |            | -                 |
-| `DFN-dualFlatNoLead`                                      |            | -                 |
-| `DIOC-diodesChip`                                         |            | -                 |
-| `DIOM-diodesMoulded`                                      |            | 3                 |
-| `DIOMELF-diodesMELF`                                      |            | 2                 |
-| `DIOSC-diodesConcave2Pin`                                 |            | -                 |
-| `DIOCAV-diodesChipArrayConcave`                           |            | -                 |
-| `DIOCAF-diodesChipArrayFlat`                              |            | -                 |
-| `FUSM-fusesMoulded`                                       |            | -                 |
-| `INDC-inductorsChip`                                      |            | 10                |
-| `INDM-inductorsMoulded`                                   |            | 9                 |
-| `INDP-inductorsPrecisionWireWound`                        |            | -                 |
-| `INDCAV-inductorsChipArrayConcave`                        |            | -                 |
-| `INDCAF-inductorsChipArrayFlat`                           |            | -                 |
-| `INDCAXE-resistorsChipArrayConvexE`                       |            | -                 |
-| `INDCAXS-resistorsChipArrayConvexS`                       |            | -                 |
-| `LGA-landGridArray`                                       |            | -                 |
-| `LEDC-lightEmittingDiodeChip`                             |            | 4                 |
-| `LEDM-lightEmittingDiodeMoulded`                          |            | -                 |
-| `LEDSC-lightEmittingDiodeConcave2Pin`                     |            | -                 |
-| `LEDSC-lightEmittingDiodeConcave4Pin`                     |            | -                 |
-| `OSCSC-oscillatorsSideConcave`                            |            | -                 |
-| `OSCJ-oscillatorsJlead`                                   |            | -                 |
-| `OSCL-oscillatorsLbendLead`                               |            | -                 |
-| `OSCCC-oscillatorsCornerConcave`                          |            | -                 |
-| `PLCC-plasticLeadedChipCarriers`                          |            | 13                |
-| `PLCCS-plasticLeadedChipCarrierSocketsSquare`             |            | -                 |
-| `QFP30P-quadFlatPackages`                                 |            | 26                |
-| `QFP40P-quadFlatPackages`                                 |            | 39                |
-| `QFP50P-quadFlatPackages`                                 |            | 45                |
-| `QFP635P-quadFlatPackages`                                |            | -                 |
-| `QFP65P-quadFlatPackages`                                 |            | 19                |
-| `QFP80P-quadFlatPackages`                                 |            | 13                |
-| `QFP100P-quadFlatPackages`                                |            | 5                 |
-| `CQFP-ceramicQuadFlatPackages`                            |            | -                 |
-| `QFN35P-quadFlatNoLeadPackages`                           |            | -                 |
-| `QFN40P-quadFlatNoLeadPackages`                           |            | 2                 |
-| `QFN50P-quadFlatNoLeadPackages`                           |            | 37                |
-| `QFN55P-quadFlatNoLeadPackages`                           |            | -                 |
-| `QFN65P-quadFlatNoLeadPackages`                           |            | 21                |
-| `QFN70P-quadFlatNoLeadPackages`                           |            | -                 |
-| `QFN80P-quadFlatNoLeadPackages`                           |            | 17                |
-| `QFN90P-quadFlatNoLeadPackages`                           |            | -                 |
-| `QFN100P-quadFlatNoLeadPackages`                          |            | -                 |
-| `PQFN40P-pullBackQuadFlatNoLead`                          |            | -                 |
-| `PQFN50P-pullBackQuadFlatNoLead`                          |            | -                 |
-| `PQFN65P-pullBackQuadFlatNoLead`                          |            | -                 |
-| `PQFN80P-pullBackQuadFlatNoLead`                          |            | -                 |
-| `LCC-quadLeadlessCeramicChipCarriers`                     |            | -                 |
-| `LCCS-quadLeadlessCeramicChipCarriersSide`                |            | -                 |
-| `RESC-resistorsChip`                                      |            | 12                |
-| `RESM-resistorsMoulded`                                   |            | -                 |
-| `RESMELF-resistorsMELF`                                   |            | 5                 |
-| `RESCAV-resistorsChipArrayConcave`                        |            | -                 |
-| `RESCAXE-resistorsChipArrayConvexE`                       |            | 7                 |
-| `RESCAXS-resistorsChipArrayConvexS`                       |            | 6                 |
-| `RESCAF-resistorsChipArrayFlat`                           |            | 3                 |
-| `SODFL-smallOutlineDiodesFlatLead`                        |            | 5                 |
-| `SOJ-smallOutlineJleaded`                                 |            | 46                |
-| `SOIC127P-smallOutlineIntegratedCircuit`                  |            | 49                |
-| `SOIC25xP-smallOutlineIntegratedCircuit`                  |            | 10                |
-| `SOP30P-smallOutlinePackage`                              |            | 4                 |
-| `SOP40P-smallOutlinePackage`                              |            | 12                |
-| `SOP50P-smallOutlinePackage`                              |            | 1                 |
-| `SOP55P-smallOutlinePackage`                              |            | 1                 |
-| `SOP635P-smallOutlinePackage`                             |            | 15                |
-| `SOP65P-smallOutlinePackage`                              |            | 26                |
-| `SOP80P-smallOutlinePackage`                              |            | 8                 |
-| `SOP100P-smallOutlinePackage`                             |            | 2                 |
-| `SOP147P-smallOutlinePackage`                             |            | -                 |
-| `SOP192P-smallOutlinePackage`                             |            | -                 |
-| `SON-smallOutlineNoLead`                                  |            | -                 |
-| `PSON-pullBackSmallOutlineNoLead`                         |            | -                 |
-| `SOTFL-smallOutlineTransistorsFlatLead (SOT-89)`          |            | 11                |
-| `SOD-JEDEC`                                               |            | 2                 |
-| `SOT143-JEDEC`                                            |            | 2                 |
-| `SOT343-JEDEC`                                            |            | 2                 |
-| `SOT23-JEDEC`                                             |            | 4                 |
-| `SOT223-JEDEC`                                            |            | 2                 |
-| `SOT26-JEDEC`                                             |            | 1                 |
-| `SOT323-JEDEC`                                            |            | 2                 |
-| `SOT363-JEDEC`                                            |            | 1                 |
-| `TO`                                                      |            | 21                |
-| `SOCAF-integratedCircuitsChipArrayFlat`                   |            | -                 |
-| `SOCAV-integratedCircuitsChipArrayConcave`                |            | -                 |
+| `BGA30P-ballGridArrayNonSolderMaskDefined`                | -          | -                 |
+| `BGA35P-ballGridArrayNonSolderMaskDefined`                | -          | -                 |
+| `BGA40P-ballGridArrayNonSolderMaskDefined`                | Started    | 1                 |
+| `BGA50P-ballGridArrayNonSolderMaskDefined`                | Started    | 9                 |
+| `BGA65P-ballGridArrayNonSolderMaskDefined`                | Started    | 3                 |
+| `BGA75P-ballGridArrayNonSolderMaskDefined`                | -          | -                 |
+| `BGA80P-ballGridArrayNonSolderMaskDefined`                | Started    | 17                |
+| `BGA100P-ballGridArrayNonSolderMaskDefined`               | Started    | 16                |
+| `BGA127P-ballGridArrayNonSolderMaskDefined`               | Started    | 38                |
+| `BGA150P-ballGridArrayNonSolderMaskDefined`               | Started    | 1                 |
+| `BGA30P-ballGridArraySolderMaskDefined`                   | -          | -                 |
+| `BGA35P-ballGridArraySolderMaskDefined`                   | -          | -                 |
+| `BGA40P-ballGridArraySolderMaskDefined`                   | Started    | 1                 |
+| `BGA50P-ballGridArraySolderMaskDefined`                   | Started    | 9                 |
+| `BGA65P-ballGridArraySolderMaskDefined`                   | Started    | 3                 |
+| `BGA75P-ballGridArraySolderMaskDefined`                   | -          | -                 |
+| `BGA80P-ballGridArraySolderMaskDefined`                   | Started    | 17                |
+| `BGA100P-ballGridArraySolderMaskDefined`                  | Started    | 16                |
+| `BGA127P-ballGridArraySolderMaskDefined`                  | Started    | 38                |
+| `BGA150P-ballGridArraySolderMaskDefined`                  | Started    | 1                 |
+| `BGAS-ballGridArrayStaggeredNonSolderMaskDefined`         | Started    | 1                 |
+| `BGAS-ballGridArrayStaggeredSolderMaskDefined`            | Started    | 1                 |
+| `CAPCAV-capacitorsChipArrayConcave`                       | -          | -                 |
+| `CAPCAF-capacitorsChipArrayFlat`                          | -          | -                 |
+| `CAPCAXE-resistorsChipArrayConvexE`                       | -          | -                 |
+| `CAPCAXS-resistorsChipArrayConvexS`                       | -          | -                 |
+| `CAPC-capacitorsChipNonPolarized`                         | Started    | 18                |
+| `CAPCP-capacitorsChipPolarized`                           | Started    | 10                |
+| `CAPCWR-capacitorsChipWireRectangular`                    | Started    | 8                 |
+| `CAPM-capacitorsMouldedNonPolarized`                      | Started    | 8                 |
+| `CAPMP-capacitorsMouldedPolarized`                        | Started    | 8                 |
+| `CAPAE-capacitorsAluminiumElectrolytic`                   | Started    | 8                 |
+| `CFP127P-ceramicFlatPackage`                              | -          | -                 |
+| `CGA-columnGridArray`                                     | -          | -                 |
+| `XTAL-crystalOscillator`                                  | -          | -                 |
+| `DFN-dualFlatNoLead`                                      | -          | -                 |
+| `DIOC-diodesChip`                                         | -          | -                 |
+| `DIOM-diodesMoulded`                                      | Started    | 3                 |
+| `DIOMELF-diodesMELF`                                      | Started    | 2                 |
+| `DIOSC-diodesConcave2Pin`                                 | -          | -                 |
+| `DIOCAV-diodesChipArrayConcave`                           | -          | -                 |
+| `DIOCAF-diodesChipArrayFlat`                              | -          | -                 |
+| `FUSM-fusesMoulded`                                       | -          | -                 |
+| `INDC-inductorsChip`                                      | Started    | 10                |
+| `INDM-inductorsMoulded`                                   | Started    | 9                 |
+| `INDP-inductorsPrecisionWireWound`                        | -          | -                 |
+| `INDCAV-inductorsChipArrayConcave`                        | -          | -                 |
+| `INDCAF-inductorsChipArrayFlat`                           | -          | -                 |
+| `INDCAXE-resistorsChipArrayConvexE`                       | -          | -                 |
+| `INDCAXS-resistorsChipArrayConvexS`                       | -          | -                 |
+| `LGA-landGridArray`                                       | -          | -                 |
+| `LEDC-lightEmittingDiodeChip`                             | Started    | 4                 |
+| `LEDM-lightEmittingDiodeMoulded`                          | -          | -                 |
+| `LEDSC-lightEmittingDiodeConcave2Pin`                     | -          | -                 |
+| `LEDSC-lightEmittingDiodeConcave4Pin`                     | -          | -                 |
+| `OSCSC-oscillatorsSideConcave`                            | -          | -                 |
+| `OSCJ-oscillatorsJlead`                                   | -          | -                 |
+| `OSCL-oscillatorsLbendLead`                               | -          | -                 |
+| `OSCCC-oscillatorsCornerConcave`                          | -          | -                 |
+| `PLCC-plasticLeadedChipCarriers`                          | Started    | 13                |
+| `PLCCS-plasticLeadedChipCarrierSocketsSquare`             | -          | -                 |
+| `QFP30P-quadFlatPackages`                                 | Started    | 26                |
+| `QFP40P-quadFlatPackages`                                 | Started    | 39                |
+| `QFP50P-quadFlatPackages`                                 | Started    | 45                |
+| `QFP635P-quadFlatPackages`                                | -          | -                 |
+| `QFP65P-quadFlatPackages`                                 | Started    | 19                |
+| `QFP80P-quadFlatPackages`                                 | Started    | 13                |
+| `QFP100P-quadFlatPackages`                                | Started    | 5                 |
+| `CQFP-ceramicQuadFlatPackages`                            | -          | -                 |
+| `QFN35P-quadFlatNoLeadPackages`                           | -          | -                 |
+| `QFN40P-quadFlatNoLeadPackages`                           | Started    | 2                 |
+| `QFN50P-quadFlatNoLeadPackages`                           | Started    | 37                |
+| `QFN55P-quadFlatNoLeadPackages`                           | -          | -                 |
+| `QFN65P-quadFlatNoLeadPackages`                           | Started    | 21                |
+| `QFN70P-quadFlatNoLeadPackages`                           | -          | -                 |
+| `QFN80P-quadFlatNoLeadPackages`                           | Started    | 17                |
+| `QFN90P-quadFlatNoLeadPackages`                           | -          | -                 |
+| `QFN100P-quadFlatNoLeadPackages`                          | -          | -                 |
+| `PQFN40P-pullBackQuadFlatNoLead`                          | -          | -                 |
+| `PQFN50P-pullBackQuadFlatNoLead`                          | -          | -                 |
+| `PQFN65P-pullBackQuadFlatNoLead`                          | -          | -                 |
+| `PQFN80P-pullBackQuadFlatNoLead`                          | -          | -                 |
+| `LCC-quadLeadlessCeramicChipCarriers`                     | -          | -                 |
+| `LCCS-quadLeadlessCeramicChipCarriersSide`                | -          | -                 |
+| `RESC-resistorsChip`                                      | Started    | 12                |
+| `RESM-resistorsMoulded`                                   | -          | -                 |
+| `RESMELF-resistorsMELF`                                   | Started    | 5                 |
+| `RESCAV-resistorsChipArrayConcave`                        | -          | -                 |
+| `RESCAXE-resistorsChipArrayConvexE`                       | Started    | 7                 |
+| `RESCAXS-resistorsChipArrayConvexS`                       | Started    | 6                 |
+| `RESCAF-resistorsChipArrayFlat`                           | Started    | 3                 |
+| `SODFL-smallOutlineDiodesFlatLead`                        | Started    | 5                 |
+| `SOJ-smallOutlineJleaded`                                 | Started    | 46                |
+| `SOIC127P-smallOutlineIntegratedCircuit`                  | Started    | 49                |
+| `SOIC25xP-smallOutlineIntegratedCircuit`                  | Started    | 10                |
+| `SOP30P-smallOutlinePackage`                              | Started    | 4                 |
+| `SOP40P-smallOutlinePackage`                              | Started    | 12                |
+| `SOP50P-smallOutlinePackage`                              | Started    | 1                 |
+| `SOP55P-smallOutlinePackage`                              | Started    | 1                 |
+| `SOP635P-smallOutlinePackage`                             | Started    | 15                |
+| `SOP65P-smallOutlinePackage`                              | Started    | 26                |
+| `SOP80P-smallOutlinePackage`                              | Started    | 8                 |
+| `SOP100P-smallOutlinePackage`                             | Started    | 2                 |
+| `SOP147P-smallOutlinePackage`                             | -          | -                 |
+| `SOP192P-smallOutlinePackage`                             | -          | -                 |
+| `SON-smallOutlineNoLead`                                  | -          | -                 |
+| `PSON-pullBackSmallOutlineNoLead`                         | -          | -                 |
+| `SOTFL-smallOutlineTransistorsFlatLead (SOT-89)`          | Started    | 11                |
+| `SOD-JEDEC`                                               | Started    | 2                 |
+| `SOT143-JEDEC`                                            | Started    | 2                 |
+| `SOT343-JEDEC`                                            | Started    | 2                 |
+| `SOT23-JEDEC`                                             | Started    | 4                 |
+| `SOT223-JEDEC`                                            | Started    | 2                 |
+| `SOT26-JEDEC`                                             | Started    | 1                 |
+| `SOT323-JEDEC`                                            | Started    | 2                 |
+| `SOT363-JEDEC`                                            | Started    | 1                 |
+| `TO`                                                      | Started    | 21                |
+| `SOCAF-integratedCircuitsChipArrayFlat`                   | -          | -                 |
+| `SOCAV-integratedCircuitsChipArrayConcave`                | -          | -                 |
