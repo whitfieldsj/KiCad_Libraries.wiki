@@ -2,66 +2,66 @@ The following table shows the current status of the Non-IPC-7251 Land Pattern Li
 
 | Library (.kicad_mod)                                      | Status     | No. Land Patterns |
 |-----------------------------------------------------------|------------|-------------------|
-| `AMP-amplifiers`                                          |            | -                 |
-| `BAT-batteries`                                           |            | -                 |
-| `DIOB-bridgeRectifiers`                                   |            | -                 |
-| `CONV-converters`                                         |            | -                 |
-| `XTAL-crystalOscillator`                                  |            | -                 |
-| `FB-ferriteBeads`                                         |            | -                 |
-| `FIL-filters`                                             |            | -                 |
-| `FUSE-fuses`                                              |            | -                 |
-| `FUSER-fusesResettable`                                   |            | -                 |
-| `HSINK-heatSinks`                                         |            | -                 |
-| `IND-inductors`                                           |            | -                 |
-| `LED-lightEmittingDiodes`                                 |            | -                 |
-| `LED7S-7SegmentDisplays`                                  |            | -                 |
-| `LCD-liquidCrystalDisplay`                                |            | -                 |
-| `MIC-microphones`                                         |            | -                 |
-| `MOV`                                                     |            | -                 |
-| `OPTO-optoisolators`                                      |            | -                 |
-| `OSC-oscillators`                                         |            | -                 |
-| `PAD`                                                     |            | -                 |
-| `PHODET-photoDetectors`                                   |            | -                 |
-| `REG-regulators`                                          |            | -                 |
-| `RELAY-relays`                                            |            | -                 |
-| `SHIELD`                                                  |            | -                 |
-| `SPKR-speakers`                                           |            | -                 |
-| `STIF-stiffners`                                          |            | -                 |
-| `SW-switches`                                             |            | -                 |
-| `THERM-thermistors`                                       |            | -                 |
-| `XDCR-transducersIRDA`                                    |            | -                 |
-| `TVS-transientVoltageSuppressors`                         |            | -                 |
-| `TVSP-transientVoltageSuppressorsPolarized`               |            | -                 |
-| `TRANS-transistorOutlinesCustom`                          |            | -                 |
-| `XFMR-transformers`                                       |            | -                 |
-| `TRIM-trimmersPotentiometers`                             |            | -                 |
-| `TUNER-tuners`                                            |            | -                 |
-| `VAR-varistors`                                           |            | -                 |
-| `VCO-voltageControlledOscillator`                         |            | -                 |
-| `EXPP-exposedPad`                                         |            | -                 |
-| `CONN125P-headersHirose`                                  | Started    |                   |
-| `CONN200P-headersJST`                                     | Started    |                   |
-| `CONN254P-headersAMP`                                     | Started    |                   |
-| `CONN254P-headersGenericShrouded`                         | Started    |                   |
-| `CONN254P-headersMolex`                                   | Started    |                   |
-| `CONN254P-headersPhoenix`                                 | Started    |                   |
-| `CONN350P-headersPhoenix`                                 | Started    |                   |
-| `CONN500P-headersPhoenix`                                 | Started    |                   |
-| `CONN-audioVisualConnectorsLiSheng`                       | Started    |                   |
-| `CONN-audioVisualConnectorsPDI`                           | Started    |                   |
-| `CONN-audioVisualConnectorsProsignal`                     | Started    |                   |
-| `CONN-audioVisualConnectorsTyco`                          | Started    |                   |
-| `CONN-connectorsMiscellaneous`                            | Started    |                   |
-| `CONN-DsubConnectorsAssmann`                              | Started    |                   |
-| `CONN-DsubConnectorsTyco`                                 | Started    |                   |
-| `CONN-ITConnectorsFCI`                                    | Started    |                   |
-| `CONN-ITConnectorsGeneric`                                | Started    |                   |
-| `CONN-ITConnectorsLumberg`                                | Started    |                   |
-| `CONN-ITConnectorsMolex`                                  | Started    |                   |
-| `CONN-ITConnectorsTyco`                                   | Started    |                   |
-| `CONN-ITConnectorsWiznet`                                 | Started    |                   |
-| `CONN-ITConnectorsWurth`                                  | Started    |                   |
-| `CONN-RFConnectorsLEMO`                                   | Started    |                   |
-| `CONN-RFConnectorsRadiall`                                | Started    |                   |
-| `CONN-RFConnectorsRosenburger`                            | Started    |                   |
-| `CONN-RFConnectorsTyco`                                   | Started    |                   |
+| `AMP-amplifiers`                                          | -          | -                 |
+| `BAT-batteries`                                           | 17         | -                 |
+| `DIOB-bridgeRectifiers`                                   | -          | -                 |
+| `CONV-converters`                                         | -          | -                 |
+| `XTAL-crystalOscillator`                                  | 7          | -                 |
+| `FB-ferriteBeads`                                         | -          | -                 |
+| `FIL-filters`                                             | -          | -                 |
+| `FUSE-fuses`                                              | -          | -                 |
+| `FUSER-fusesResettable`                                   | -          | -                 |
+| `HSINK-heatSinks`                                         | 8          | -                 |
+| `IND-inductors`                                           | -          | -                 |
+| `LED-lightEmittingDiodes`                                 | -          | -                 |
+| `LED7S-7SegmentDisplays`                                  | 8          | -                 |
+| `LCD-liquidCrystalDisplay`                                | -          | -                 |
+| `MIC-microphones`                                         | -          | -                 |
+| `MOV`                                                     | -          | -                 |
+| `OPTO-optoisolators`                                      | -          | -                 |
+| `OSC-oscillators`                                         | -          | -                 |
+| `PAD`                                                     | -          | -                 |
+| `PHODET-photoDetectors`                                   | -          | -                 |
+| `REG-regulators`                                          | -          | -                 |
+| `RELAY-relays`                                            | -          | -                 |
+| `SHIELD`                                                  | -          | -                 |
+| `SPKR-speakers`                                           | -          | -                 |
+| `STIF-stiffners`                                          | -          | -                 |
+| `SW-switches`                                             | -          | -                 |
+| `THERM-thermistors`                                       | -          | -                 |
+| `XDCR-transducersIRDA`                                    | -          | -                 |
+| `TVS-transientVoltageSuppressors`                         | -          | -                 |
+| `TVSP-transientVoltageSuppressorsPolarized`               | -          | -                 |
+| `TRANS-transistorOutlinesCustom`                          | -          | -                 |
+| `XFMR-transformers`                                       | -          | -                 |
+| `TRIM-trimmersPotentiometers`                             | -          | -                 |
+| `TUNER-tuners`                                            | -          | -                 |
+| `VAR-varistors`                                           | -          | -                 |
+| `VCO-voltageControlledOscillator`                         | -          | -                 |
+| `EXPP-exposedPad`                                         | -          | -                 |
+| `CONN125P-headersHirose`                                  | Started    | 26                |
+| `CONN200P-headersJST`                                     | Started    | 30                |
+| `CONN254P-headersAMP`                                     | Started    | 9                 |
+| `CONN254P-headersGenericShrouded`                         | Started    | 10                |
+| `CONN254P-headersMolex`                                   | Started    | 27                |
+| `CONN254P-headersPhoenix`                                 | Started    | 11                |
+| `CONN350P-headersPhoenix`                                 | Started    | 15                |
+| `CONN500P-headersPhoenix`                                 | Started    | 15                |
+| `CONN-audioVisualConnectorsLiSheng`                       | Started    | 1                 |
+| `CONN-audioVisualConnectorsPDI`                           | Started    | 5                 |
+| `CONN-audioVisualConnectorsProsignal`                     | Started    | 5                 |
+| `CONN-audioVisualConnectorsTyco`                          | Started    | 2                 |
+| `CONN-connectorsMiscellaneous`                            | -          | -                 |
+| `CONN-DsubConnectorsAssmann`                              | Started    | 1                 |
+| `CONN-DsubConnectorsTyco`                                 | Started    | 11                |
+| `CONN-ITConnectorsFCI`                                    | Started    | 4                 |
+| `CONN-ITConnectorsGeneric`                                | Started    | 2                 |
+| `CONN-ITConnectorsLumberg`                                | Started    | 2                 |
+| `CONN-ITConnectorsMolex`                                  | Started    | 4                 |
+| `CONN-ITConnectorsTyco`                                   | Started    | 8                 |
+| `CONN-ITConnectorsWiznet`                                 | Started    | 1                 |
+| `CONN-ITConnectorsWurth`                                  | Started    | 1                 |
+| `CONN-RFConnectorsLEMO`                                   | Started    | 1                 |
+| `CONN-RFConnectorsRadiall`                                | Started    | 1                 |
+| `CONN-RFConnectorsRosenburger`                            | Started    | 1                 |
+| `CONN-RFConnectorsTyco`                                   | Started    | 2                 |
