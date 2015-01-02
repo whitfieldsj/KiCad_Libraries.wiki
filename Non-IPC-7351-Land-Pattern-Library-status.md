@@ -2,62 +2,62 @@ The following table shows the current status of the Non-IPC-7351 Land Pattern Li
 
 | Library (.dcm, .lib)     			| Status            | No. Land Patterns |
 |-----------------------------------------------|-------------------|-------------------|
-| `AMP-amplifiers`				|                   | -                 |
-| `BAT-batteries`				|                   | -                 |
-| `CAPV-capacitorsVariable`			|                   | -                 |
-| `CAPCAV-capacitorsChipArrayConcave`		|                   | -                 |
-| `CAPCAF-capacitorsChipArrayFlat`		|                   | -                 |
-| `CAP-capacitorsMiscellaneous`			|                   | -                 |
-| `XTAL-crystalOscillator`		        |                   | -                 |
-| `DIO-diodesMiscellaneous`			|                   | -                 |
-| `DIOB-bridgeRectifiers`		        |                   | -                 |
-| `FB-ferriteBeads`			        |                   | -                 |
-| `FID-fiducials`			        |                   | -                 |
-| `FIL-filters`					|                   | -                 |
-| `FUSE-fuses`				        |                   | -                 |
-| `FUSER-fusesResettable`			|                   | -                 |
-| `IND-inductorsMiscellaneous`			|                   | -                 |
-| `INDCAV-inductorsChipArrayConcave`		|                   | -                 |
-| `INDCAF-inductorsChipArrayFlat`		|                   | -                 |
-| `KEYPAD`				        |                   | -                 |
-| `LED-lightEmittingDiodes`			|                   | -                 |
-| `LCD-liquidCrystalDisplay`			|                   | -                 |
-| `MIC-microphones`			     	|                   | -                 |
-| `OPTO-optoisolators`				|                   | -                 |
-| `OSC-oscillators`			        |                   | -                 |
-| `BQFPS-bumberQuadFlatPackageSide`		|                   | -                 |
-| `BQFPC-bumberQuadFlatPackageCenter`		|                   | -                 |
-| `RESCAV-resistorsChipArrayConcave`		|                   | -                 |
-| `RESCAXE-resistorsChipArrayConvexTypeE`	|                   | -                 |
-| `RESCAXS-resistorsChipArrayConvexTypeS`	|                   | -                 |
-| `RESCAF-resistorsChipArrayFlat`		|                   | -                 |
-| `RELAY-relays`				|                   | -                 |
-| `SPKR-speakers`			    	|                   | -                 |
-| `SW-switches`				        |                   | -                 |
-| `TP-testPointsRound`				|                   | -                 |
-| `TPS-testPointsSquare`			|                   | -                 |
-| `THERM-thermistors`			        |                   | -                 |
-| `XCVR-transceivers`			        |                   | -                 |
-| `XDCR-transducersIRDA`			|                   | -                 |
-| `TVSP-transientVoltageSuppressorsPolarized`   |                   | -                 |
-| `TVS-transientVoltageSuppressors`		|                   | -                 |
-| `TRANS-transistorOutlinesCustom`		|                   | -                 |
-| `XFMR-transformers`				|                   | -                 |
-| `TRIM-trimmersPotentiometers`			|                   | -                 |
-| `TUNER-tuners`			        |                   | -                 |
-| `VAR-varistors`				|                   | -                 |
-| `VCO-voltageControlledOscillator`		|                   | -                 |
-| `VREG-voltageRegulatorsCustom`		|                   | -                 |
-| `CONN50P-headersHirose`                       | Started           | -                 |
-| `CONN80P-headersGenericPinStrip`              | Started           | -                 |
-| `CONN125P-headersHirose`                      | Started           | -                 |
-| `CONN125P-headersMolex`	                | Started           | -                 |
-| `CONN200P-headersJST`	                        | Started           | -                 |
-| `CONN254P-headersGenericPinStrip`             | Started           | -                 |
-| `CONN300P-headersAVX`	                        | Started           | -                 |
-| `CONN-audioVisualConnectorsGeneric`           | Started           | -                 |
-| `CONN-connectorsMiscellaneous`                | Started           | -                 |
-| `CONN-ITConnectorsGeneric`                    | Started           | -                 |
-| `CONN-ITConnectorsMolex`                      | Started           | -                 |
-| `CONN-RFConnectorsHirose`                     | Started           | -                 |
-| `CONN-RFConnectorsMolex`                      | Started           | -                 |
+| `AMP-amplifiers`				| -                 | -                 |
+| `BAT-batteries`				| Started           | 5                 |
+| `CAPV-capacitorsVariable`			| -                 | -                 |
+| `CAPCAV-capacitorsChipArrayConcave`		| -                 | -                 |
+| `CAPCAF-capacitorsChipArrayFlat`		| -                 | -                 |
+| `CAP-capacitorsMiscellaneous`			| -                 | -                 |
+| `XTAL-crystalOscillator`		        | Started           | 4                 |
+| `DIO-diodesMiscellaneous`			| -                 | -                 |
+| `DIOB-bridgeRectifiers`		        | -                 | -                 |
+| `FB-ferriteBeads`			        | -                 | -                 |
+| `FID-fiducials`			        | Started           | 4                 |
+| `FIL-filters`					| -                 | -                 |
+| `FUSE-fuses`				        | -                 | -                 |
+| `FUSER-fusesResettable`			| -                 | -                 |
+| `IND-inductorsMiscellaneous`			| -                 | -                 |
+| `INDCAV-inductorsChipArrayConcave`		| -                 | -                 |
+| `INDCAF-inductorsChipArrayFlat`		| -                 | -                 |
+| `KEYPAD`				        | -                 | -                 |
+| `LED-lightEmittingDiodes`			| -                 | -                 |
+| `LCD-liquidCrystalDisplay`			| -                 | -                 |
+| `MIC-microphones`			     	| -                 | -                 |
+| `OPTO-optoisolators`				| -                 | -                 |
+| `OSC-oscillators`			        | -                 | -                 |
+| `BQFPS-bumberQuadFlatPackageSide`		| -                 | -                 |
+| `BQFPC-bumberQuadFlatPackageCenter`		| -                 | -                 |
+| `RESCAV-resistorsChipArrayConcave`		| -                 | -                 |
+| `RESCAXE-resistorsChipArrayConvexTypeE`	| -                 | -                 |
+| `RESCAXS-resistorsChipArrayConvexTypeS`	| -                 | -                 |
+| `RESCAF-resistorsChipArrayFlat`		| -                 | -                 |
+| `RELAY-relays`				| -                 | -                 |
+| `SPKR-speakers`			    	| -                 | -                 |
+| `SW-switches`				        | -                 | -                 |
+| `TP-testPointsRound`				| Started           | 6                 |
+| `TPS-testPointsSquare`			| Started           | 4                 |
+| `THERM-thermistors`			        | -                 | -                 |
+| `XCVR-transceivers`			        | -                 | -                 |
+| `XDCR-transducersIRDA`			| -                 | -                 |
+| `TVSP-transientVoltageSuppressorsPolarized`   | -                 | -                 |
+| `TVS-transientVoltageSuppressors`		| -                 | -                 |
+| `TRANS-transistorOutlinesCustom`		| -                 | -                 |
+| `XFMR-transformers`				| -                 | -                 |
+| `TRIM-trimmersPotentiometers`			| -                 | -                 |
+| `TUNER-tuners`			        | -                 | -                 |
+| `VAR-varistors`				| -                 | -                 |
+| `VCO-voltageControlledOscillator`		| -                 | -                 |
+| `VREG-voltageRegulatorsCustom`		| -                 | -                 |
+| `CONN50P-headersHirose`                       | Started           | 80                |
+| `CONN80P-headersGenericPinStrip`              | Started           | 95                |
+| `CONN125P-headersHirose`                      | Started           | 43                |
+| `CONN125P-headersMolex`	                | Started           | 15                |
+| `CONN200P-headersJST`	                        | Started           | 14                |
+| `CONN254P-headersGenericPinStrip`             | Started           | 117               |
+| `CONN300P-headersAVX`	                        | Started           | 10                |
+| `CONN-audioVisualConnectorsGeneric`           | Started           | 4                 |
+| `CONN-connectorsMiscellaneous`                | Started           | 2                 |
+| `CONN-ITConnectorsGeneric`                    | Started           | 6                 |
+| `CONN-ITConnectorsMolex`                      | Started           | 1                 |
+| `CONN-RFConnectorsHirose`                     | Started           | 1                 |
+| `CONN-RFConnectorsMolex`                      | Started           | 1                 |
