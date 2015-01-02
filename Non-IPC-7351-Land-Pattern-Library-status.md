@@ -48,15 +48,16 @@ The following table shows the current status of the Non-IPC-7351 Land Pattern Li
 | `VAR-varistors`				|                   | -                 |
 | `VCO-voltageControlledOscillator`		|                   | -                 |
 | `VREG-voltageRegulatorsCustom`		|                   | -                 |
-| ``			                        | Started           | -                 |
-| ``			                        | Started           | -                 |
-| ``			                        | Started           | -                 |
-| ``			                        | Started           | -                 |
-| ``			                        | Started           | -                 |
-| ``			                        | Started           | -                 |
-| ``			                        | Started           | -                 |
-| ``			                        | Started           | -                 |
-| ``			                        | Started           | -                 |
-| ``			                        | Started           | -                 |
-| ``			                        | Started           | -                 |
-| ``			                        | Started           | -                 |
+| `CONN50P-headersHirose`                       | Started           | -                 |
+| `CONN80P-headersGenericPinStrip`              | Started           | -                 |
+| `CONN125P-headersHirose`                      | Started           | -                 |
+| `CONN125P-headersMolex`	                | Started           | -                 |
+| `CONN200P-headersJST`	                        | Started           | -                 |
+| `CONN254P-headersGenericPinStrip`             | Started           | -                 |
+| `CONN300P-headersAVX`	                        | Started           | -                 |
+| `CONN-audioVisualConnectorsGeneric`           | Started           | -                 |
+| `CONN-connectorsMiscellaneous`                | Started           | -                 |
+| `CONN-ITConnectorsGeneric`                    | Started           | -                 |
+| `CONN-ITConnectorsMolex`                      | Started           | -                 |
+| `CONN-RFConnectorsHirose`                     | Started           | -                 |
+| `CONN-RFConnectorsMolex`                      | Started           | -                 |
