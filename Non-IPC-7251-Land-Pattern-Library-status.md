@@ -39,4 +39,9 @@ The following table shows the current status of the Non-IPC-7251 Land Pattern Li
 | `VAR-varistors`                                           |            | -                 |
 | `VCO-voltageControlledOscillator`                         |            | -                 |
 | `EXPP-exposedPad`                                         |            | -                 |
-| `CONN-<connectors/headers>`                               |            | -                 |
+| ``                               |            | -                 |
+| ``                               |            | -                 |
+| ``                               |            | -                 |
+| ``                               |            | -                 |
+| ``                               |            | -                 |
+| ``                               |            | -                 |
