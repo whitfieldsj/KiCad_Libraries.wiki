@@ -48,4 +48,15 @@ The following table shows the current status of the Non-IPC-7351 Land Pattern Li
 | `VAR-varistors`				|                   | -                 |
 | `VCO-voltageControlledOscillator`		|                   | -                 |
 | `VREG-voltageRegulatorsCustom`		|                   | -                 |
-| `CONN-<connectors/headers>`			|                   | -                 |
+| ``			                        | Started           | -                 |
+| ``			                        | Started           | -                 |
+| ``			                        | Started           | -                 |
+| ``			                        | Started           | -                 |
+| ``			                        | Started           | -                 |
+| ``			                        | Started           | -                 |
+| ``			                        | Started           | -                 |
+| ``			                        | Started           | -                 |
+| ``			                        | Started           | -                 |
+| ``			                        | Started           | -                 |
+| ``			                        | Started           | -                 |
+| ``			                        | Started           | -                 |
